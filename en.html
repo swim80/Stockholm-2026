@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas in Stockholm</title>
+<meta name="description" content="Wed 23 – Sat 26 December 2026. Every stop explains what it is, what to do there and how to get there. Swedish Christmas food is explained in the glossary.">
+<meta name="theme-color" content="#0B1633">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1633;--bg2:#08102A;--card:#14244D;--line:#22356B;--ink:#F4F1EA;--mute:#B9C3DD;--gold:#F2C14E;--red:#E8574A;--green:#4CC38A;--ice:#8CC8F5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;
+ background:radial-gradient(circle at 12% 8%,#ffffff22 1.5px,transparent 2px) 0 0/90px 90px,
+ radial-gradient(circle at 60% 40%,#ffffff18 1px,transparent 1.5px) 0 0/130px 130px,
+ linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) fixed;background-color:var(--bg)}
+h1,h2,h3{font-family:Commissioner,Inter,system-ui,sans-serif;line-height:1.12;margin:0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:14px;font-weight:800}
+a{color:var(--ice)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.lights{height:34px;overflow:hidden;position:relative}
+.lights svg{display:block;width:100%;height:34px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1180px;margin:0 auto;padding:6px 18px 0}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid var(--line)}
+.langs a.on{background:var(--gold);color:#0B1633;border-color:var(--gold)}
+.hero{padding:26px 0 34px}
+.hero h1{font-size:clamp(38px,7vw,64px);font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:12px 0 0;font-size:17px;max-width:70ch;color:var(--mute)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15px}
+.facts b{display:block;font-size:13px;font-weight:600;color:var(--gold)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--ink);text-decoration:none;display:block;position:relative}
+.day::before{content:"";position:absolute;top:-1px;left:16px;right:16px;height:3px;border-radius:0 0 3px 3px;background:var(--c)}
+.day small{color:var(--mute);font-size:13px}.day strong{display:block;font-family:Commissioner,Inter,sans-serif;font-size:22px;margin:2px 0 6px}
+.day span{font-size:14px;line-height:1.45;display:block;color:var(--mute)}
+@media(max-width:760px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.links{display:flex;gap:18px;padding:12px 18px;font-size:15px;max-width:1180px;margin:0 auto;overflow-x:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.links a{color:var(--ink);text-decoration:none;font-weight:600;flex:none}
+@media(min-width:900px){.links{position:sticky;top:0;background:#0B1633F2;z-index:2;backdrop-filter:blur(6px)}}
+section{padding:42px 0;border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin:-6px 0 24px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p,.card li{color:var(--mute);margin:0 0 6px}
+.card ul{margin:0;padding-left:18px}
+.card .sw{display:block;font-size:14px;color:var(--gold);font-weight:600;margin:0 0 8px}
+.big{font-family:Commissioner,Inter,sans-serif;font-size:30px;font-weight:800;color:var(--gold);display:block;line-height:1.1;margin-bottom:6px}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--gold);margin-left:6px}
+.tl>li{position:relative;padding:0 0 28px 24px}
+.tl>li::before{content:"";position:absolute;left:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-shadow:0 0 10px #F2C14E66}
+.tl .t{font-weight:700;color:var(--gold);font-size:15px}
+.tl h3{font-size:20px;margin:2px 0 6px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tl p{margin:0 0 5px;color:var(--mute);max-width:74ch}
+.tl p b{color:var(--ink);font-weight:600}
+.tl ul.s{margin:6px 0 4px;padding-left:18px;color:var(--mute);max-width:74ch}
+.tl ul.s li{padding-bottom:5px}
+.tag{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.ok{background:#1E5A3D;color:#BFF2D6}.todo{background:#6B2219;color:#FFD3CC}.chk{background:#173A63;color:#CDE6FB}
+.todo-list{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-width:780px}
+.todo-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.todo-list li::before{content:"";flex:none;width:18px;height:18px;border:2px solid var(--gold);border-radius:4px;margin-top:3px}
+.note{font-size:14px;color:var(--mute);margin-top:22px;max-width:72ch}
+footer{padding:30px 0 50px;color:var(--mute);font-size:14px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body{background:#fff;color:#000}.lights,.links,.langs{display:none}}
+</style>
+</head>
+<body>
+
+<div class="lights" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="xMinYMin slice"><path d="M0,4 Q25,26 50,4 Q75,26 100,4 Q125,26 150,4 Q175,26 200,4 Q225,26 250,4 Q275,26 300,4 Q325,26 350,4 Q375,26 400,4 Q425,26 450,4 Q475,26 500,4 Q525,26 550,4 Q575,26 600,4 Q625,26 650,4 Q675,26 700,4 Q725,26 750,4 Q775,26 800,4 Q825,26 850,4 Q875,26 900,4 Q925,26 950,4 Q975,26 1000,4 Q1025,26 1050,4 Q1075,26 1100,4 Q1125,26 1150,4 Q1175,26 1200,4" stroke="#ffffff55" stroke-width="1.5" fill="none"/><circle cx="25" cy="17" r="6" fill="#F2C14E"/><circle cx="75" cy="17" r="6" fill="#E8574A"/><circle cx="125" cy="17" r="6" fill="#4CC38A"/><circle cx="175" cy="17" r="6" fill="#6CB8F0"/><circle cx="225" cy="17" r="6" fill="#F2C14E"/><circle cx="275" cy="17" r="6" fill="#E8574A"/><circle cx="325" cy="17" r="6" fill="#4CC38A"/><circle cx="375" cy="17" r="6" fill="#6CB8F0"/><circle cx="425" cy="17" r="6" fill="#F2C14E"/><circle cx="475" cy="17" r="6" fill="#E8574A"/><circle cx="525" cy="17" r="6" fill="#4CC38A"/><circle cx="575" cy="17" r="6" fill="#6CB8F0"/><circle cx="625" cy="17" r="6" fill="#F2C14E"/><circle cx="675" cy="17" r="6" fill="#E8574A"/><circle cx="725" cy="17" r="6" fill="#4CC38A"/><circle cx="775" cy="17" r="6" fill="#6CB8F0"/><circle cx="825" cy="17" r="6" fill="#F2C14E"/><circle cx="875" cy="17" r="6" fill="#E8574A"/><circle cx="925" cy="17" r="6" fill="#4CC38A"/><circle cx="975" cy="17" r="6" fill="#6CB8F0"/><circle cx="1025" cy="17" r="6" fill="#F2C14E"/><circle cx="1075" cy="17" r="6" fill="#E8574A"/><circle cx="1125" cy="17" r="6" fill="#4CC38A"/><circle cx="1175" cy="17" r="6" fill="#6CB8F0"/></svg></div>
+<div class="bar"><span>🎄</span><nav class="langs" aria-label="Language"><a href="el.html" hreflang="el">Ελληνικά</a><a href="en.html" hreflang="en" class=on>English</a><a href="it.html" hreflang="it">Italiano</a></nav></div>
+<header class="hero"><div class="wrap"><h1>Christmas in <span>Stockholm</span></h1><p>Wed 23 – Sat 26 December 2026. Every stop explains what it is, what to do there and how to get there. Swedish Christmas food is explained in the glossary.</p><div class="facts">
+<div><b>Stay</b>Studio Guldgränd, Guldgränd 5, Södermalm</div>
+<div><b>Check-in</b>From 16:00</div>
+<div><b>Arrival</b>Wed 23/12, 12:10 Arlanda</div>
+<div><b>Departure</b>Sat 26/12, 17:50 Arlanda</div>
+<div><b>Daylight</b>~08:45 – 14:50</div>
+</div><nav class="strip">
+<a class="day" style="--c:var(--gold)" href="#d1"><small>Wed 23/12</small><strong>Old Town</strong><span>Christmas market, lights, ice skating, dinner at Pelikan 20:30</span></a>
+<a class="day" style="--c:var(--red)" href="#d2"><small>Thu 24/12 · Christmas Eve</small><strong>Skansen</strong><span>Groceries, open-air museum, photo museum, julbord at Tre Valv 19:00</span></a>
+<a class="day" style="--c:var(--green)" href="#d3"><small>Fri 25/12 · Christmas Day</small><strong>At home</strong><span>City views, cooking 12–15, the big tree at night</span></a>
+<a class="day" style="--c:var(--ice)" href="#d4"><small>Sat 26/12</small><strong>Vasa & sales</strong><span>The ship museum, metro art stations, shopping, flight</span></a>
+</nav></div></header>
+<nav class="links"><a href="#map">Areas</a><a href="#d1">Wed 23</a><a href="#d2">Thu 24</a><a href="#d3">Fri 25</a><a href="#d4">Sat 26</a><a href="#dict">Glossary</a><a href="#move">Getting around</a><a href="#shop">Sales</a><a href="#pack">Packing</a><a href="#todo">To do</a></nav>
+<main class="wrap">
+<section id="map"><h2>The areas in a nutshell</h2><p class="sub">Stockholm is built on islands. You will move around four of them, all close to each other.</p><div class="grid">
+<div class="card"><h3>Södermalm</h3><span class="sw">“Söder” · where you stay</span><p>The big island to the south: a lively neighbourhood with restaurants, bars and small shops. The studio is at its northern edge, above Slussen.</p></div>
+<div class="card"><h3>Slussen</h3><span class="sw">The hub next to the studio</span><p>Where Södermalm meets the Old Town. Metro station and the ferry pier are here. Major works are going on, so expect detours.</p></div>
+<div class="card"><h3>Gamla Stan</h3><span class="sw">“Old Town” · 5 min walk</span><p>A small island with the medieval town: cobbled lanes, colourful houses, the Royal Palace and the cathedral. Just cross the bridge from Slussen.</p></div>
+<div class="card"><h3>Djurgården</h3><span class="sw">Park island with museums</span><p>A green island to the east with the big museums (Skansen, Vasa). A 10-minute ferry ride from Slussen.</p></div>
+<div class="card"><h3>Norrmalm</h3><span class="sw">The shopping centre</span><p>The modern centre to the north: department stores, the Central Station (Stockholm C) and Kungsträdgården park.</p></div>
+</div></section>
+<section id="d1"><h2>Wednesday 23/12 · Old Town</h2><p class="sub">Last day of the Christmas market and last chance to buy wine before the holidays.</p><ul class="tl">
+<li><div class="t">12:10 – 13:30</div><h3>Arrival at Arlanda and transfer</h3>
+<p><b>How to get there:</b> The Arlanda Express train takes 18 min to the Central Station (Stockholm C). There take the metro (T-bana), red or green line southbound, 2 stops to Slussen. Then 3–5 min on foot to the studio.</p>
+</li>
+<li><div class="t">13:30</div><h3>Luggage <span class="tag chk">To confirm with the host</span></h3>
+<p>Check-in is from 16:00. If the host can't keep the bags earlier, leave them in a locker at the Central Station before taking the metro.</p>
+</li>
+<li><div class="t">14:30</div><h3>Christmas market on Stortorget square</h3>
+<p><b>What it is:</b> Gamla Stan is the Old Town, and <b>Stortorget</b> (“Big Square”) is its main square. The Christmas market is held here, the oldest in town (since 1837): red wooden stalls with handicrafts, sweets, sausages and hot glögg. Today is the last day, until 18:00.</p>
+<p><b>How to get there:</b> From the studio cross the Slussen bridge into the Old Town and walk up the lanes, about 10 min. In Maps: “Stortorget, Stockholm”.</p>
+<p><b>Around the square, all a few steps apart:</b></p>
+<ul class="s"><li><b>Storkyrkan:</b> Stockholm's cathedral, a Gothic church 2 min from the square, next to the Palace. Worth going inside (usually a small ticket): a large wooden statue of St George and the Dragon and the oldest painting showing Stockholm.</li><li><b>Royal Palace (Kungliga slottet):</b> the huge building next to the cathedral. See it from outside as you pass.</li><li><b>Västerlånggatan:</b> the Old Town's main pedestrian street, with small shops, souvenirs and cafés. Just stroll along it southwards.</li><li><b>Mårten Trotzigs gränd:</b> the narrowest alley in town, only 90 cm wide, with steps. A one-minute photo stop at the south end of Västerlånggatan.</li></ul>
+</li>
+<li><div class="t">Afternoon</div><h3>Systembolaget: wine for the holidays <span class="tag todo">Must be today</span></h3>
+<p><b>What it is:</b> The state-run chain of shops: the only place to buy wine and spirits to take home (supermarkets only sell light beer). Closed 24–26/12, so buy today for the dinner on the 25th.</p>
+</li>
+<li><div class="t">16:00</div><h3>Check-in at the studio</h3>
+<p>A short rest and warm clothes for the evening.</p>
+</li>
+<li><div class="t">~17:00</div><h3>Walk through the centre with the Christmas lights</h3>
+<p><b>What it is:</b> A walk in Norrmalm: lit-up streets (Hamngatan, Biblioteksgatan) and the Christmas windows of the NK department store. You end up at Kungsträdgården park, right next to it.</p>
+<p><b>How to get there:</b> Metro from Slussen to T-Centralen (2 stops), or 20–25 min on foot through the Old Town.</p>
+</li>
+<li><div class="t">~18:00 – 19:30</div><h3>Ice skating in Kungsträdgården park</h3>
+<p><b>What it is:</b> Kungsträdgården (“the King's Garden”) is a central park. In winter an outdoor skating rink is set up among lit trees. Skates for rent on site (until 20:00, ~100 SEK/hour).</p>
+<p>Stop by 19:30 to reach dinner comfortably.</p>
+</li>
+<li><div class="t">20:30</div><h3>Dinner: Pelikan <span class="tag ok">Booked</span></h3>
+<p><b>What it is:</b> A historic Swedish beer hall in Södermalm from the early 20th century: a big wood-panelled hall and traditional Swedish food (meatballs, herring, pork).</p>
+<p><b>Booking:</b> Blekingegatan 40, Södermalm. Table for 2, 2-hour seating (until ~22:30).</p>
+<p><b>How to get there:</b> From Kungsträdgården walk to T-Centralen (5 min) and take the metro, green line southbound, to Skanstull (~10 min). Then 5 min on foot. Leave the rink ~19:45. Back home: metro from Skanstull to Slussen (2 stops).</p>
+</li>
+</ul></section>
+<section id="d2"><h2>Thursday 24/12 · Christmas Eve</h2><p class="sub">The Swedes' big day: they celebrate on Christmas Eve. Shops close early, so do the shopping in the morning.</p><ul class="tl">
+<li><div class="t">Early morning</div><h3>Groceries for the 25th at ICA Kvantum Södermalm</h3>
+<p><b>What it is:</b> A large supermarket in Södermalm, open today until 16:00. Buy the Swedish Christmas food (see the glossary) and leave it in the studio's fridge.</p>
+</li>
+<li><div class="t">10:30 – 14:00</div><h3>Skansen: the open-air museum</h3>
+<p><b>What it is:</b> The oldest open-air museum in the world (1891). Like a whole village on a hill: old houses, farms and workshops from all over Sweden, with people in traditional dress. At Christmas the houses are decorated the old way. There are also Nordic animals: elk, bears, reindeer, wolves. Today it closes at 14:00.</p>
+<p><b>How to get there:</b> It is on Djurgården island. Take the ferry (Djurgårdsfärjan) from the Slussen pier, 10 min to the Allmänna gränd stop, then 5–10 min uphill to the entrance. The SL ticket is valid on the ferry. Come back the same way.</p>
+</li>
+<li><div class="t">14:30</div><h3>Fotografiska: the photography museum <span class="tag chk">Closing time to check</span></h3>
+<p><b>What it is:</b> A museum of contemporary photography in an old brick customs house on the water, with a top-floor café and views over the whole city. Assume it closes at 17:00.</p>
+<p><b>How to get there:</b> 10 min on foot from the studio, along the waterfront east of Slussen.</p>
+</li>
+<li><div class="t">15:00</div><h3>Kalle Anka on TV</h3>
+<p><b>What it is:</b> Donald Duck. Since 1960, every Christmas Eve at 15:00 Swedish TV shows the same Disney programme and half the country watches it. If you're at the studio, switch on the TV.</p>
+</li>
+<li><div class="t">17:00</div><h3>Christmas Eve service at the cathedral <span class="tag chk">Optional · time to check</span></h3>
+<p>A service with candles and choir at Storkyrkan. There is also a midnight service at 23:00.</p>
+</li>
+<li><div class="t">19:00</div><h3>Dinner: julbord at Tre Valv <span class="tag ok">Booked</span></h3>
+<p><b>What it is:</b> A restaurant in the Old Town inside 15th-century brick vaults (“Tre Valv” means “three vaults”). Tonight it serves julbord, the traditional Swedish Christmas buffet.</p>
+<p><b>Booking:</b> Järntorget 83, Gamla Stan. Julbord for 2, 845 SEK/person (~€77) + VAT, drinks extra.</p>
+<p><b>How to get there:</b> ~10 min on foot: cross the Slussen bridge. Järntorget is the first small square of the Old Town.</p>
+</li>
+</ul></section>
+<section id="d3"><h2>Friday 25/12 · Christmas Day</h2><p class="sub">The quietest day: almost everything is closed. A day for walks, cooking and lights.</p><ul class="tl">
+<li><div class="t">Early morning</div><h3>Julotta at the cathedral <span class="tag chk">Optional · time to check</span></h3>
+<p><b>What it is:</b> The early Christmas morning service, before dawn, by candlelight only.</p>
+</li>
+<li><div class="t">Morning</div><h3>Views from above: Monteliusvägen & Skinnarviksberget</h3>
+<p><b>Monteliusvägen:</b> a path along the top of the Södermalm cliff, with a panoramic view of the Old Town, the water and City Hall, 5 min from the studio.</p>
+<p><b>Skinnarviksberget:</b> the highest natural point in the centre, a rocky hill with a 360° view, 15–20 min west.</p>
+<p>For a longer walk: <b>Söder Mälarstrand</b>, the waterfront promenade below.</p>
+</li>
+<li><div class="t">12:00 – 15:00</div><h3>Cooking & Christmas dinner at the studio</h3>
+<p>Free time. If you forgot something, ICA is open today 09:00–22:00.</p>
+</li>
+<li><div class="t">After 15:00</div><h3>The big Christmas tree at Skeppsbron</h3>
+<p><b>What it is:</b> Skeppsbron is the quay on the east side of the Old Town. A 38-metre tree with more than 5,000 lights stands there every year.</p>
+<p><b>How to get there:</b> 5 min on foot: cross the Slussen bridge and turn right along the water.</p>
+</li>
+</ul></section>
+<section id="d4"><h2>Saturday 26/12 · Vasa & sales</h2><p class="sub">The flight is at 17:50. Leave the centre at 15:00–15:30.</p><ul class="tl">
+<li><div class="t">10:00</div><h3>Vasa Museum: the ship that sank <span class="tag chk">Opening on 26/12 to check</span></h3>
+<p><b>What it is:</b> Scandinavia's most visited museum: a complete 1628 warship that sank on its maiden voyage, minutes after launch. Raised in 1961, almost all original. Allow 1.5 hours.</p>
+<p><b>How to get there:</b> On Djurgården: the same ferry from Slussen, then 10 min on foot.</p>
+<p>If it's closed: <b>Historiska</b> (History Museum, Viking treasures), 11:00–17:00.</p>
+</li>
+<li><div class="t">12:00</div><h3>Metro stations that are works of art</h3>
+<p><b>What it is:</b> Many stations are carved into the rock and painted by artists. <b>T-Centralen</b> (blue line) looks like a blue cave with painted vines, <b>Kungsträdgården</b> like a colourful cave with statues. No extra ticket needed.</p>
+<p><b>How to get there:</b> Ferry back to Slussen, metro to T-Centralen, change to the blue line: Kungsträdgården is one stop on, next to the shops.</p>
+</li>
+<li><div class="t">12:30</div><h3>Boxing Day sales (mellandagsrea)</h3>
+<p><b>What it is:</b> Sweden's biggest sale of the year, between Christmas and New Year. Shops below.</p>
+</li>
+<li><div class="t">15:00 – 15:30</div><h3>Luggage & airport</h3>
+<p>Metro to the Central Station, Arlanda Express (18 min). By bus, leave at 15:00.</p>
+</li>
+</ul></section>
+<section id="dict"><h2>Glossary: Swedish Christmas food</h2><p class="sub">What you'll find at the Christmas Eve buffet and in the supermarket for the dinner on the 25th.</p><div class="grid">
+<div class="card"><h3>Julbord</h3><span class="sw">“Christmas table”</span><p>The big Christmas buffet. Eaten in rounds, with a clean plate each time: fish, cold meats, hot dishes, sweets.</p></div>
+<div class="card"><h3>Gravlax</h3><span class="sw">Cured salmon</span><p>Raw salmon cured for days in salt, sugar and dill, thinly sliced. Like smoked salmon but milder, with a sweet mustard-dill sauce.</p></div>
+<div class="card"><h3>Sill</h3><span class="sw">Pickled herring</span><p>Herring fillets in sauces (mustard, onion, cream), eaten cold with boiled potatoes. The first dish of every julbord.</p></div>
+<div class="card"><h3>Julskinka</h3><span class="sw">Christmas ham</span><p>Boiled leg of pork with a mustard and breadcrumb crust, served cold in slices. Sold ready-made.</p></div>
+<div class="card"><h3>Köttbullar</h3><span class="sw">Swedish meatballs</span><p>Small meatballs with gravy and lingonberry jam, a tart red berry.</p></div>
+<div class="card"><h3>Janssons frestelse</h3><span class="sw">“Jansson's temptation”</span><p>Potato gratin with cream, onion and anchovies. The favourite hot dish of the julbord.</p></div>
+<div class="card"><h3>Pepparkakor</h3><span class="sw">Spiced biscuits</span><p>Very thin, crisp biscuits with cinnamon, ginger and cloves, shaped like hearts or stars.</p></div>
+<div class="card"><h3>Risgrynsgröt</h3><span class="sw">Christmas rice pudding</span><p>Warm rice pudding with cinnamon. An almond is hidden inside: whoever finds it has luck in the new year.</p></div>
+<div class="card"><h3>Glögg</h3><span class="sw">Mulled wine</span><p>Red wine warmed with spices, served with raisins and almonds in the glass. Also available alcohol-free.</p></div>
+<div class="card"><h3>Lussekatter</h3><span class="sw">Saffron buns</span><p>Yellow sweet buns with saffron and raisins, S-shaped. In every bakery in December.</p></div>
+</div></section>
+<section id="move"><h2>Getting around</h2><div class="grid">
+<div class="card"><h3>Arlanda Express</h3><span class=big>18'</span><p>Fast train to the Central Station, every 15 min, ~340 SEK per person. Look for 2-for-1 offers.</p></div>
+<div class="card"><h3>Flygbussarna</h3><span class=big>45'</span><p>Airport bus to Cityterminalen, next to the Central Station, ~119 SEK. The cheapest.</p></div>
+<div class="card"><h3>SL</h3><p>One SL ticket (SL app or station machines) is valid on the metro, buses and the ferry to Djurgården.</p></div>
+</div></section>
+<section id="shop"><h2>Sales (26/12)</h2><div class="grid">
+<div class="card"><h3>Department stores</h3><p><b>NK</b> (Hamngatan 18–20, opens 11:00), <b>Åhléns City</b>, <b>MOOD</b>, <b>Gallerian</b>, and the pedestrian street <b>Drottninggatan</b>.</p></div>
+<div class="card"><h3>Swedish brands</h3><p>COS, Arket, Weekday, Acne Studios, Our Legacy, Filippa K, Totême, Fjällräven, Stutterheim.</p></div>
+<div class="card"><h3>Design & practical</h3><p>Svenskt Tenn (Strandvägen 5), Designtorget. Tax-free does not apply to EU residents. Cards accepted everywhere.</p></div>
+</div></section>
+<section id="pack"><h2>Packing & practical</h2><div class="grid">
+<div class="card"><h3>Weather</h3><span class="big">+1° / −3°C</span><p>December averages, possible snow, ~6 hours of daylight.</p></div>
+<div class="card"><h3>In the suitcase</h3><ul><li>Thermal underwear and layers</li><li>Warm waterproof jacket</li><li>Waterproof boots with good grip</li><li>Hat, gloves, scarf, thick socks</li><li>Something smarter for Christmas Eve</li><li>Room for shopping on the way back</li></ul></div>
+<div class="card"><h3>Ask the host</h3><ul><li>Does the kitchen have an oven?</li><li>Luggage storage before check-in (16:00)</li><li>Luggage storage after check-out on 26/12</li></ul></div>
+</div></section>
+<section id="todo" style="border-bottom:0"><h2>To do</h2><ul class="todo-list">
+<li>Host: bags before check-in and after check-out, oven</li>
+<li>Fotografiska closing time on Christmas Eve (17:00 or 20:00)</li>
+<li>Times of Christmas Eve services at Storkyrkan (17:00 / 23:00)</li>
+<li>Vasa Museum open on 26/12</li>
+<li>Julotta time (optional)</li>
+<li>Ryanair checked bag for the way back</li>
+</ul><p class="note">Opening hours and prices from official sites and city guides, December 2026. Anything marked “to check” is not confirmed.</p></section></main>
+<footer>Stockholm · 23–26.12.2026 · God Jul ✨</footer></body></html>

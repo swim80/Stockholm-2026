@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Χριστούγεννα στη Στοκχόλμη</title>
+<meta name="description" content="Τετ 23 – Σάβ 26 Δεκεμβρίου 2026. Κάθε στάση εξηγεί τι είναι, τι κάνετε εκεί και πώς πάτε. Τα σουηδικά φαγητά εξηγούνται στο λεξικό.">
+<meta name="theme-color" content="#0B1633">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B1633;--bg2:#08102A;--card:#14244D;--line:#22356B;--ink:#F4F1EA;--mute:#B9C3DD;--gold:#F2C14E;--red:#E8574A;--green:#4CC38A;--ice:#8CC8F5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;
+ background:radial-gradient(circle at 12% 8%,#ffffff22 1.5px,transparent 2px) 0 0/90px 90px,
+ radial-gradient(circle at 60% 40%,#ffffff18 1px,transparent 1.5px) 0 0/130px 130px,
+ linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%) fixed;background-color:var(--bg)}
+h1,h2,h3{font-family:Commissioner,Inter,system-ui,sans-serif;line-height:1.12;margin:0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:14px;font-weight:800}
+a{color:var(--ice)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.lights{height:34px;overflow:hidden;position:relative}
+.lights svg{display:block;width:100%;height:34px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1180px;margin:0 auto;padding:6px 18px 0}
+.langs{display:flex;gap:6px;flex-wrap:wrap}
+.langs a{color:var(--ink);text-decoration:none;font-size:14px;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid var(--line)}
+.langs a.on{background:var(--gold);color:#0B1633;border-color:var(--gold)}
+.hero{padding:26px 0 34px}
+.hero h1{font-size:clamp(38px,7vw,64px);font-weight:800}
+.hero h1 span{color:var(--gold)}
+.hero p{margin:12px 0 0;font-size:17px;max-width:70ch;color:var(--mute)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15px}
+.facts b{display:block;font-size:13px;font-weight:600;color:var(--gold)}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--ink);text-decoration:none;display:block;position:relative}
+.day::before{content:"";position:absolute;top:-1px;left:16px;right:16px;height:3px;border-radius:0 0 3px 3px;background:var(--c)}
+.day small{color:var(--mute);font-size:13px}.day strong{display:block;font-family:Commissioner,Inter,sans-serif;font-size:22px;margin:2px 0 6px}
+.day span{font-size:14px;line-height:1.45;display:block;color:var(--mute)}
+@media(max-width:760px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.links{display:flex;gap:18px;padding:12px 18px;font-size:15px;max-width:1180px;margin:0 auto;overflow-x:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.links a{color:var(--ink);text-decoration:none;font-weight:600;flex:none}
+@media(min-width:900px){.links{position:sticky;top:0;background:#0B1633F2;z-index:2;backdrop-filter:blur(6px)}}
+section{padding:42px 0;border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin:-6px 0 24px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p,.card li{color:var(--mute);margin:0 0 6px}
+.card ul{margin:0;padding-left:18px}
+.card .sw{display:block;font-size:14px;color:var(--gold);font-weight:600;margin:0 0 8px}
+.big{font-family:Commissioner,Inter,sans-serif;font-size:30px;font-weight:800;color:var(--gold);display:block;line-height:1.1;margin-bottom:6px}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--gold);margin-left:6px}
+.tl>li{position:relative;padding:0 0 28px 24px}
+.tl>li::before{content:"";position:absolute;left:-10px;top:4px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--gold);box-shadow:0 0 10px #F2C14E66}
+.tl .t{font-weight:700;color:var(--gold);font-size:15px}
+.tl h3{font-size:20px;margin:2px 0 6px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tl p{margin:0 0 5px;color:var(--mute);max-width:74ch}
+.tl p b{color:var(--ink);font-weight:600}
+.tl ul.s{margin:6px 0 4px;padding-left:18px;color:var(--mute);max-width:74ch}
+.tl ul.s li{padding-bottom:5px}
+.tag{display:inline-block;font-family:Inter,sans-serif;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.ok{background:#1E5A3D;color:#BFF2D6}.todo{background:#6B2219;color:#FFD3CC}.chk{background:#173A63;color:#CDE6FB}
+.todo-list{list-style:none;padding:0;margin:0;display:grid;gap:8px;max-width:780px}
+.todo-list li{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:10px}
+.todo-list li::before{content:"";flex:none;width:18px;height:18px;border:2px solid var(--gold);border-radius:4px;margin-top:3px}
+.note{font-size:14px;color:var(--mute);margin-top:22px;max-width:72ch}
+footer{padding:30px 0 50px;color:var(--mute);font-size:14px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{body{background:#fff;color:#000}.lights,.links,.langs{display:none}}
+</style>
+</head>
+<body>
+
+<div class="lights" aria-hidden="true"><svg viewBox="0 0 1200 34" preserveAspectRatio="xMinYMin slice"><path d="M0,4 Q25,26 50,4 Q75,26 100,4 Q125,26 150,4 Q175,26 200,4 Q225,26 250,4 Q275,26 300,4 Q325,26 350,4 Q375,26 400,4 Q425,26 450,4 Q475,26 500,4 Q525,26 550,4 Q575,26 600,4 Q625,26 650,4 Q675,26 700,4 Q725,26 750,4 Q775,26 800,4 Q825,26 850,4 Q875,26 900,4 Q925,26 950,4 Q975,26 1000,4 Q1025,26 1050,4 Q1075,26 1100,4 Q1125,26 1150,4 Q1175,26 1200,4" stroke="#ffffff55" stroke-width="1.5" fill="none"/><circle cx="25" cy="17" r="6" fill="#F2C14E"/><circle cx="75" cy="17" r="6" fill="#E8574A"/><circle cx="125" cy="17" r="6" fill="#4CC38A"/><circle cx="175" cy="17" r="6" fill="#6CB8F0"/><circle cx="225" cy="17" r="6" fill="#F2C14E"/><circle cx="275" cy="17" r="6" fill="#E8574A"/><circle cx="325" cy="17" r="6" fill="#4CC38A"/><circle cx="375" cy="17" r="6" fill="#6CB8F0"/><circle cx="425" cy="17" r="6" fill="#F2C14E"/><circle cx="475" cy="17" r="6" fill="#E8574A"/><circle cx="525" cy="17" r="6" fill="#4CC38A"/><circle cx="575" cy="17" r="6" fill="#6CB8F0"/><circle cx="625" cy="17" r="6" fill="#F2C14E"/><circle cx="675" cy="17" r="6" fill="#E8574A"/><circle cx="725" cy="17" r="6" fill="#4CC38A"/><circle cx="775" cy="17" r="6" fill="#6CB8F0"/><circle cx="825" cy="17" r="6" fill="#F2C14E"/><circle cx="875" cy="17" r="6" fill="#E8574A"/><circle cx="925" cy="17" r="6" fill="#4CC38A"/><circle cx="975" cy="17" r="6" fill="#6CB8F0"/><circle cx="1025" cy="17" r="6" fill="#F2C14E"/><circle cx="1075" cy="17" r="6" fill="#E8574A"/><circle cx="1125" cy="17" r="6" fill="#4CC38A"/><circle cx="1175" cy="17" r="6" fill="#6CB8F0"/></svg></div>
+<div class="bar"><span>🎄</span><nav class="langs" aria-label="Language"><a href="el.html" hreflang="el" class=on>Ελληνικά</a><a href="en.html" hreflang="en">English</a><a href="it.html" hreflang="it">Italiano</a></nav></div>
+<header class="hero"><div class="wrap"><h1>Χριστούγεννα στη <span>Στοκχόλμη</span></h1><p>Τετ 23 – Σάβ 26 Δεκεμβρίου 2026. Κάθε στάση εξηγεί τι είναι, τι κάνετε εκεί και πώς πάτε. Τα σουηδικά φαγητά εξηγούνται στο λεξικό.</p><div class="facts">
+<div><b>Διαμονή</b>Studio Guldgränd, Guldgränd 5, Södermalm</div>
+<div><b>Check-in</b>Από 16:00</div>
+<div><b>Άφιξη</b>Τετ 23/12, 12:10 Arlanda</div>
+<div><b>Αναχώρηση</b>Σάβ 26/12, 17:50 Arlanda</div>
+<div><b>Φως ημέρας</b>~08:45 – 14:50</div>
+</div><nav class="strip">
+<a class="day" style="--c:var(--gold)" href="#d1"><small>Τετ 23/12</small><strong>Παλιά Πόλη</strong><span>Χριστουγεννιάτικη αγορά, φώτα, πατινάζ, δείπνο Pelikan 20:30</span></a>
+<a class="day" style="--c:var(--red)" href="#d2"><small>Πέμ 24/12 · Παραμονή</small><strong>Skansen</strong><span>Σούπερ μάρκετ, υπαίθριο μουσείο, μουσείο φωτογραφίας, julbord Tre Valv 19:00</span></a>
+<a class="day" style="--c:var(--green)" href="#d3"><small>Παρ 25/12 · Χριστούγεννα</small><strong>Στο σπίτι</strong><span>Θέες της πόλης, μαγείρεμα 12–15, το δέντρο το βράδυ</span></a>
+<a class="day" style="--c:var(--ice)" href="#d4"><small>Σάβ 26/12</small><strong>Vasa & εκπτώσεις</strong><span>Μουσείο του πλοίου, σταθμοί μετρό-τέχνη, ψώνια, πτήση</span></a>
+</nav></div></header>
+<nav class="links"><a href="#map">Περιοχές</a><a href="#d1">Τετ 23</a><a href="#d2">Πέμ 24</a><a href="#d3">Παρ 25</a><a href="#d4">Σάβ 26</a><a href="#dict">Λεξικό</a><a href="#move">Μετακινήσεις</a><a href="#shop">Εκπτώσεις</a><a href="#pack">Ρούχα</a><a href="#todo">Εκκρεμότητες</a></nav>
+<main class="wrap">
+<section id="map"><h2>Οι περιοχές με δυο λόγια</h2><p class="sub">Η Στοκχόλμη είναι χτισμένη πάνω σε νησιά. Θα κινηθείτε σε τέσσερα από αυτά, όλα κοντά μεταξύ τους.</p><div class="grid">
+<div class="card"><h3>Södermalm</h3><span class="sw">«Söder» · εκεί μένετε</span><p>Το μεγάλο νησί στα νότια. Γειτονιά με κόσμο, εστιατόρια, μπαρ και μικρά μαγαζιά. Το studio είναι στη βόρεια άκρη του, πάνω από το Slussen.</p></div>
+<div class="card"><h3>Slussen</h3><span class="sw">Ο κόμβος δίπλα στο studio</span><p>Το σημείο όπου η Södermalm ενώνεται με την Παλιά Πόλη. Εδώ είναι ο σταθμός μετρό και η αποβάθρα για το φέρι. Γίνονται μεγάλα έργα, οπότε περιμένετε παρακάμψεις.</p></div>
+<div class="card"><h3>Gamla Stan</h3><span class="sw">«Παλιά Πόλη» · 5' με τα πόδια</span><p>Μικρό νησί με τη μεσαιωνική πόλη: πλακόστρωτα στενά, χρωματιστά σπίτια, το Παλάτι και ο καθεδρικός. Περνάτε απλώς τη γέφυρα από το Slussen.</p></div>
+<div class="card"><h3>Djurgården</h3><span class="sw">Νησί-πάρκο με μουσεία</span><p>Πράσινο νησί στα ανατολικά με τα μεγάλα μουσεία (Skansen, Vasa). Πάτε με φέρι 10 λεπτών από το Slussen.</p></div>
+<div class="card"><h3>Norrmalm</h3><span class="sw">Το εμπορικό κέντρο</span><p>Το σύγχρονο κέντρο στα βόρεια: πολυκαταστήματα, ο Κεντρικός Σταθμός (Stockholm C), το πάρκο Kungsträdgården.</p></div>
+</div></section>
+<section id="d1"><h2>Τετάρτη 23/12 · Παλιά Πόλη</h2><p class="sub">Τελευταία μέρα της χριστουγεννιάτικης αγοράς και τελευταία ευκαιρία για κρασί πριν τις γιορτές.</p><ul class="tl">
+<li><div class="t">12:10 – 13:30</div><h3>Άφιξη στο Arlanda και μεταφορά</h3>
+<p><b>Πώς πάτε:</b> Το τρένο Arlanda Express σας πάει σε 18' στον Κεντρικό Σταθμό (Stockholm C). Εκεί παίρνετε το μετρό (T-bana), κόκκινη ή πράσινη γραμμή προς τα νότια, 2 στάσεις ως το Slussen. Από εκεί 3–5' με τα πόδια ως το studio.</p>
+</li>
+<li><div class="t">13:30</div><h3>Βαλίτσες <span class="tag chk">Εκκρεμεί με τον host</span></h3>
+<p>Το check-in είναι από τις 16:00. Αν ο host δεν κρατά βαλίτσες νωρίτερα, αφήστε τις σε θυρίδα στον Κεντρικό Σταθμό πριν πάρετε το μετρό.</p>
+</li>
+<li><div class="t">14:30</div><h3>Χριστουγεννιάτικη αγορά στην πλατεία Stortorget</h3>
+<p><b>Τι είναι:</b> Η Gamla Stan είναι η Παλιά Πόλη, και η <b>Stortorget</b> («Μεγάλη Πλατεία») είναι η κεντρική της πλατεία. Εκεί στήνεται η χριστουγεννιάτικη αγορά, η παλαιότερη της πόλης (από το 1837): κόκκινα ξύλινα περίπτερα με χειροποίητα, γλυκά, λουκάνικα και ζεστό glögg. Σήμερα είναι η τελευταία μέρα, ως τις 18:00.</p>
+<p><b>Πώς πάτε:</b> Από το studio περνάτε τη γέφυρα του Slussen προς την Παλιά Πόλη και ανεβαίνετε τα στενά, περίπου 10'. Στο Maps: «Stortorget, Stockholm».</p>
+<p><b>Γύρω από την πλατεία, όλα σε λίγα βήματα:</b></p>
+<ul class="s"><li><b>Storkyrkan:</b> ο καθεδρικός ναός, μια γοτθική εκκλησία 2 λεπτά από την πλατεία, δίπλα στο Παλάτι. Αξίζει να μπείτε (συνήθως με μικρό εισιτήριο): μέσα υπάρχει ένα μεγάλο ξύλινο γλυπτό του Αγίου Γεωργίου με τον δράκο και ο παλαιότερος πίνακας που δείχνει τη Στοκχόλμη.</li><li><b>Βασιλικό Παλάτι (Kungliga slottet):</b> το τεράστιο κτίριο δίπλα στον καθεδρικό. Το βλέπετε απ' έξω καθώς περνάτε.</li><li><b>Västerlånggatan:</b> ο κεντρικός πεζόδρομος της Παλιάς Πόλης, με μαγαζάκια, σουβενίρ και καφέ. Απλώς τον περπατάτε προς τα νότια.</li><li><b>Mårten Trotzigs gränd:</b> το πιο στενό σοκάκι της πόλης, μόλις 90 εκατοστά, με σκαλιά. Ένα λεπτό στάση για φωτογραφία, στο νότιο τέλος της Västerlånggatan.</li></ul>
+</li>
+<li><div class="t">Απόγευμα</div><h3>Systembolaget: κρασί για τις γιορτές <span class="tag todo">Οπωσδήποτε σήμερα</span></h3>
+<p><b>Τι είναι:</b> Η κρατική αλυσίδα καταστημάτων. Είναι το μόνο μέρος όπου αγοράζεις κρασί και ποτά για το σπίτι (στα σούπερ μάρκετ υπάρχει μόνο ελαφριά μπίρα). Κλειστό 24–26/12, οπότε αγοράζετε σήμερα για το τραπέζι της 25ης.</p>
+</li>
+<li><div class="t">16:00</div><h3>Check-in στο studio</h3>
+<p>Λίγη ξεκούραση και ζεστά ρούχα για το βράδυ.</p>
+</li>
+<li><div class="t">~17:00</div><h3>Βόλτα στο κέντρο με τα χριστουγεννιάτικα φώτα</h3>
+<p><b>Τι είναι:</b> Βόλτα στο Norrmalm: φωτισμένοι δρόμοι (Hamngatan, Biblioteksgatan) και οι χριστουγεννιάτικες βιτρίνες του πολυκαταστήματος NK. Καταλήγετε στο πάρκο Kungsträdgården, δίπλα.</p>
+<p><b>Πώς πάτε:</b> Μετρό από το Slussen ως T-Centralen (2 στάσεις), ή 20–25' με τα πόδια μέσα από την Παλιά Πόλη.</p>
+</li>
+<li><div class="t">~18:00 – 19:30</div><h3>Πατινάζ στο πάρκο Kungsträdgården</h3>
+<p><b>Τι είναι:</b> Το Kungsträdgården («Κήπος του Βασιλιά») είναι κεντρικό πάρκο. Τον χειμώνα στήνεται υπαίθρια πίστα πατινάζ ανάμεσα σε φωτισμένα δέντρα. Νοικιάζετε πατίνια επί τόπου (ως 20:00, ~100 SEK/ώρα).</p>
+<p>Σταματήστε ως τις 19:30 για να προλάβετε άνετα το δείπνο.</p>
+</li>
+<li><div class="t">20:30</div><h3>Δείπνο: Pelikan <span class="tag ok">Κλεισμένο</span></h3>
+<p><b>Τι είναι:</b> Ιστορική σουηδική μπιραρία στη Södermalm, από τις αρχές του 20ού αιώνα: μεγάλη αίθουσα με ξύλινη επένδυση και παραδοσιακή σουηδική κουζίνα (κεφτεδάκια, ρέγγες, χοιρινό).</p>
+<p><b>Κράτηση:</b> Blekingegatan 40, Södermalm. Τραπέζι για 2, κάθισμα 2 ωρών (ως ~22:30).</p>
+<p><b>Πώς πάτε:</b> Από το Kungsträdgården περπατάτε ως T-Centralen (5') και παίρνετε μετρό, πράσινη γραμμή προς τα νότια, ως τη στάση Skanstull (~10'). Από εκεί 5' με τα πόδια. Φύγετε από την πίστα ~19:45. Επιστροφή: μετρό από Skanstull ως Slussen (2 στάσεις).</p>
+</li>
+</ul></section>
+<section id="d2"><h2>Πέμπτη 24/12 · Παραμονή</h2><p class="sub">Η μεγάλη μέρα των Σουηδών: γιορτάζουν την Παραμονή. Τα μαγαζιά κλείνουν νωρίς, οπότε τα ψώνια γίνονται πρωί.</p><ul class="tl">
+<li><div class="t">Νωρίς το πρωί</div><h3>Ψώνια για το τραπέζι της 25ης στο ICA Kvantum Södermalm</h3>
+<p><b>Τι είναι:</b> Μεγάλο σούπερ μάρκετ στη Södermalm, ανοιχτό σήμερα ως τις 16:00. Ψωνίζετε τα σουηδικά χριστουγεννιάτικα (δείτε το λεξικό) και τα αφήνετε στο ψυγείο του studio.</p>
+</li>
+<li><div class="t">10:30 – 14:00</div><h3>Skansen: το υπαίθριο μουσείο</h3>
+<p><b>Τι είναι:</b> Το παλαιότερο υπαίθριο μουσείο του κόσμου (1891). Σαν ολόκληρο χωριό σε λόφο: παλιά σπίτια, αγροκτήματα και εργαστήρια από όλη τη Σουηδία, με ανθρώπους σε παραδοσιακές στολές. Τα Χριστούγεννα τα σπίτια είναι στολισμένα όπως παλιά. Έχει και ζώα της Σκανδιναβίας: άλκες, αρκούδες, τάρανδους, λύκους. Σήμερα κλείνει στις 14:00.</p>
+<p><b>Πώς πάτε:</b> Είναι στο νησί Djurgården. Φέρι (Djurgårdsfärjan) από την αποβάθρα του Slussen, 10' ως τη στάση Allmänna gränd, και 5–10' ανηφόρα ως την είσοδο. Το εισιτήριο του SL ισχύει και στο φέρι. Επιστρέφετε με το ίδιο φέρι.</p>
+</li>
+<li><div class="t">14:30</div><h3>Fotografiska: το μουσείο φωτογραφίας <span class="tag chk">Ώρα κλεισίματος προς έλεγχο</span></h3>
+<p><b>Τι είναι:</b> Μουσείο σύγχρονης φωτογραφίας σε παλιό τελωνείο από τούβλο, πάνω στο νερό, με καφέ στον τελευταίο όροφο και θέα σε όλη την πόλη. Υπολογίστε ότι κλείνει στις 17:00.</p>
+<p><b>Πώς πάτε:</b> 10' με τα πόδια από το studio, κατά μήκος της ακτής ανατολικά του Slussen.</p>
+</li>
+<li><div class="t">15:00</div><h3>Kalle Anka στην τηλεόραση</h3>
+<p><b>Τι είναι:</b> Ο Ντόναλντ Ντακ. Από το 1960, κάθε Παραμονή στις 15:00 η σουηδική τηλεόραση δείχνει την ίδια εκπομπή της Disney, και η μισή χώρα τη βλέπει. Αν είστε στο δωμάτιο, ανοίξτε την τηλεόραση.</p>
+</li>
+<li><div class="t">17:00</div><h3>Λειτουργία της Παραμονής στον καθεδρικό <span class="tag chk">Προαιρετικό · ώρα προς έλεγχο</span></h3>
+<p>Λειτουργία με κεριά και χορωδία στο Storkyrkan. Υπάρχει και μεσονύκτια στις 23:00.</p>
+</li>
+<li><div class="t">19:00</div><h3>Δείπνο: julbord στο Tre Valv <span class="tag ok">Κλεισμένο</span></h3>
+<p><b>Τι είναι:</b> Εστιατόριο στην Παλιά Πόλη, μέσα σε θόλους από τούβλο του 15ου αιώνα («Tre Valv» σημαίνει «τρεις θόλοι»). Απόψε σερβίρει julbord, τον παραδοσιακό σουηδικό χριστουγεννιάτικο μπουφέ.</p>
+<p><b>Κράτηση:</b> Järntorget 83, Gamla Stan. Julbord για 2, 845 SEK/άτομο (~€77) + ΦΠΑ, ποτά έξτρα.</p>
+<p><b>Πώς πάτε:</b> ~10' με τα πόδια: περνάτε τη γέφυρα του Slussen. Η Järntorget είναι η πρώτη μικρή πλατεία της Παλιάς Πόλης.</p>
+</li>
+</ul></section>
+<section id="d3"><h2>Παρασκευή 25/12 · Χριστούγεννα</h2><p class="sub">Η πιο ήσυχη μέρα: σχεδόν όλα κλειστά. Μέρα για βόλτες, μαγείρεμα και φώτα.</p><ul class="tl">
+<li><div class="t">Νωρίς το πρωί</div><h3>Julotta στον καθεδρικό <span class="tag chk">Προαιρετικό · ώρα προς έλεγχο</span></h3>
+<p><b>Τι είναι:</b> Η πρωινή λειτουργία των Χριστουγέννων, πριν ξημερώσει, μόνο με κεριά.</p>
+</li>
+<li><div class="t">Πρωί</div><h3>Θέες από ψηλά: Monteliusvägen & Skinnarviksberget</h3>
+<p><b>Monteliusvägen:</b> μονοπάτι στην κορυφή του βράχου της Södermalm, με πανοραμική θέα σε Παλιά Πόλη, νερό και Δημαρχείο, 5' από το studio.</p>
+<p><b>Skinnarviksberget:</b> το ψηλότερο φυσικό σημείο του κέντρου, βραχώδης λόφος με θέα 360°, 15–20' δυτικά.</p>
+<p>Για περισσότερο περπάτημα: <b>Söder Mälarstrand</b>, ο παραλιακός πεζόδρομος από κάτω.</p>
+</li>
+<li><div class="t">12:00 – 15:00</div><h3>Μαγείρεμα & χριστουγεννιάτικο τραπέζι στο studio</h3>
+<p>Ελεύθερο διάστημα. Αν ξεχάσατε κάτι, το ICA είναι ανοιχτό σήμερα 09:00–22:00.</p>
+</li>
+<li><div class="t">Μετά τις 15:00</div><h3>Το μεγάλο χριστουγεννιάτικο δέντρο στη Skeppsbron</h3>
+<p><b>Τι είναι:</b> Η Skeppsbron είναι η προκυμαία στην ανατολική πλευρά της Παλιάς Πόλης. Εκεί στήνεται κάθε χρόνο δέντρο 38 μέτρων με πάνω από 5.000 λαμπάκια.</p>
+<p><b>Πώς πάτε:</b> 5' με τα πόδια: περνάτε τη γέφυρα του Slussen και στρίβετε δεξιά κατά μήκος του νερού.</p>
+</li>
+</ul></section>
+<section id="d4"><h2>Σάββατο 26/12 · Vasa & εκπτώσεις</h2><p class="sub">Η πτήση είναι 17:50. Φύγετε από το κέντρο 15:00–15:30.</p><ul class="tl">
+<li><div class="t">10:00</div><h3>Μουσείο Vasa: το πλοίο που βυθίστηκε <span class="tag chk">Άνοιγμα 26/12 προς έλεγχο</span></h3>
+<p><b>Τι είναι:</b> Το πιο επισκέψιμο μουσείο της Σκανδιναβίας: ολόκληρο πολεμικό πλοίο του 1628 που βυθίστηκε στο πρώτο του ταξίδι, λίγα λεπτά μετά την καθέλκυση. Ανασύρθηκε το 1961, σχεδόν όλο αυθεντικό. Χρειάζεστε 1,5 ώρα.</p>
+<p><b>Πώς πάτε:</b> Στο Djurgården: το ίδιο φέρι από το Slussen και 10' με τα πόδια.</p>
+<p>Αν είναι κλειστό: <b>Historiska</b> (Μουσείο Ιστορίας, θησαυροί των Βίκινγκ), 11:00–17:00.</p>
+</li>
+<li><div class="t">12:00</div><h3>Σταθμοί του μετρό που είναι έργα τέχνης</h3>
+<p><b>Τι είναι:</b> Πολλοί σταθμοί είναι σκαμμένοι στον βράχο και ζωγραφισμένοι από καλλιτέχνες. Ο <b>T-Centralen</b> (μπλε γραμμή) μοιάζει με μπλε σπηλιά με ζωγραφισμένα φύλλα, ο <b>Kungsträdgården</b> με πολύχρωμη σπηλιά με αγάλματα. Δεν χρειάζεται ξεχωριστό εισιτήριο.</p>
+<p><b>Πώς πάτε:</b> Φέρι πίσω στο Slussen, μετρό ως T-Centralen, εκεί αλλάζετε στην μπλε γραμμή: ο Kungsträdgården είναι ένας σταθμός παρακάτω, δίπλα στα μαγαζιά.</p>
+</li>
+<li><div class="t">12:30</div><h3>Εκπτώσεις (mellandagsrea)</h3>
+<p><b>Τι είναι:</b> Η μεγαλύτερη έκπτωση της χρονιάς στη Σουηδία, ανάμεσα στα Χριστούγεννα και την Πρωτοχρονιά. Τα μαγαζιά παρακάτω.</p>
+</li>
+<li><div class="t">15:00 – 15:30</div><h3>Βαλίτσες & αεροδρόμιο</h3>
+<p>Μετρό ως τον Κεντρικό Σταθμό, Arlanda Express (18'). Με λεωφορείο φύγετε στις 15:00.</p>
+</li>
+</ul></section>
+<section id="dict"><h2>Λεξικό: τα σουηδικά χριστουγεννιάτικα</h2><p class="sub">Αυτά θα βρείτε στον μπουφέ της Παραμονής και στο σούπερ μάρκετ για το τραπέζι της 25ης.</p><div class="grid">
+<div class="card"><h3>Julbord</h3><span class="sw">«Χριστουγεννιάτικο τραπέζι»</span><p>Ο μεγάλος χριστουγεννιάτικος μπουφές. Τρώγεται σε γύρους, με καθαρό πιάτο κάθε φορά: ψάρια, κρύα κρέατα, ζεστά, γλυκά.</p></div>
+<div class="card"><h3>Gravlax</h3><span class="sw">Μαριναρισμένος σολομός</span><p>Ωμός σολομός που «ψήνεται» για μέρες σε αλάτι, ζάχαρη και άνηθο, σε λεπτές φέτες. Σαν καπνιστός σολομός, πιο απαλός, με γλυκιά σάλτσα μουστάρδας-άνηθου.</p></div>
+<div class="card"><h3>Sill</h3><span class="sw">Ρέγγες τουρσί</span><p>Φιλέτα ρέγγας σε σάλτσες (μουστάρδα, κρεμμύδι, κρέμα), κρύα με βραστή πατάτα. Το πρώτο πιάτο κάθε julbord.</p></div>
+<div class="card"><h3>Julskinka</h3><span class="sw">Χριστουγεννιάτικο χοιρομέρι</span><p>Χοιρινό μπούτι βρασμένο, με κρούστα μουστάρδας και φρυγανιάς, κρύο σε φέτες. Πωλείται έτοιμο.</p></div>
+<div class="card"><h3>Köttbullar</h3><span class="sw">Σουηδικά κεφτεδάκια</span><p>Μικρά κεφτεδάκια με σάλτσα και μαρμελάδα lingon, ενός ξινού κόκκινου μούρου.</p></div>
+<div class="card"><h3>Janssons frestelse</h3><span class="sw">«Ο πειρασμός του Γιάνσον»</span><p>Ογκρατέν πατάτας με κρέμα, κρεμμύδι και αντζούγια. Το αγαπημένο ζεστό πιάτο του julbord.</p></div>
+<div class="card"><h3>Pepparkakor</h3><span class="sw">Μπισκότα με μπαχαρικά</span><p>Πολύ λεπτά, τραγανά μπισκότα με κανέλα, τζίντζερ και γαρίφαλο, σε σχήμα καρδιάς ή αστεριού.</p></div>
+<div class="card"><h3>Risgrynsgröt</h3><span class="sw">Χριστουγεννιάτικο ρυζόγαλο</span><p>Ζεστό ρυζόγαλο με κανέλα. Κρύβουν μέσα ένα αμύγδαλο: όποιος το βρει έχει τύχη τη νέα χρονιά.</p></div>
+<div class="card"><h3>Glögg</h3><span class="sw">Ζεστό κρασί</span><p>Κόκκινο κρασί ζεσταμένο με μπαχαρικά, με σταφίδες και αμύγδαλα στο ποτήρι. Υπάρχει και χωρίς αλκοόλ.</p></div>
+<div class="card"><h3>Lussekatter</h3><span class="sw">Τσουρεκάκια σαφράν</span><p>Κίτρινα γλυκά ψωμάκια με σαφράν και σταφίδες, σε σχήμα S. Σε κάθε φούρνο τον Δεκέμβριο.</p></div>
+</div></section>
+<section id="move"><h2>Μετακινήσεις</h2><div class="grid">
+<div class="card"><h3>Arlanda Express</h3><span class=big>18'</span><p>Γρήγορο τρένο ως τον Κεντρικό Σταθμό, κάθε 15', ~340 SEK το άτομο. Ψάξτε προσφορές 2-για-1.</p></div>
+<div class="card"><h3>Flygbussarna</h3><span class=big>45'</span><p>Λεωφορείο ως το Cityterminalen, δίπλα στον Κεντρικό Σταθμό, ~119 SEK. Το φθηνότερο.</p></div>
+<div class="card"><h3>SL</h3><p>Ένα εισιτήριο SL (εφαρμογή SL ή μηχανήματα) ισχύει σε μετρό, λεωφορεία και στο φέρι για το Djurgården.</p></div>
+</div></section>
+<section id="shop"><h2>Εκπτώσεις (26/12)</h2><div class="grid">
+<div class="card"><h3>Πολυκαταστήματα</h3><p><b>NK</b> (Hamngatan 18–20, ανοίγει 11:00), <b>Åhléns City</b>, <b>MOOD</b>, <b>Gallerian</b>, ο πεζόδρομος <b>Drottninggatan</b>.</p></div>
+<div class="card"><h3>Σουηδικές μάρκες</h3><p>COS, Arket, Weekday, Acne Studios, Our Legacy, Filippa K, Totême, Fjällräven, Stutterheim.</p></div>
+<div class="card"><h3>Design & πρακτικά</h3><p>Svenskt Tenn (Strandvägen 5), Designtorget. Tax-free δεν ισχύει για κατοίκους ΕΕ. Πληρωμή παντού με κάρτα.</p></div>
+</div></section>
+<section id="pack"><h2>Ρούχα & πρακτικά</h2><div class="grid">
+<div class="card"><h3>Καιρός</h3><span class="big">+1° / −3°C</span><p>Μέσοι όροι Δεκεμβρίου, πιθανό χιόνι, ~6 ώρες φως.</p></div>
+<div class="card"><h3>Στη βαλίτσα</h3><ul><li>Θερμικό εσώρουχο και ντύσιμο σε στρώσεις</li><li>Ζεστό αδιάβροχο μπουφάν</li><li>Αδιάβροχα μποτάκια με σόλα που κρατάει</li><li>Σκούφος, γάντια, κασκόλ, χοντρές κάλτσες</li><li>Ένα πιο κομψό σύνολο για την Παραμονή</li><li>Χώρος για ψώνια στην επιστροφή</li></ul></div>
+<div class="card"><h3>Ρωτήστε τον host</h3><ul><li>Έχει φούρνο η κουζίνα;</li><li>Φύλαξη βαλιτσών πριν το check-in (16:00)</li><li>Φύλαξη βαλιτσών μετά το check-out στις 26/12</li></ul></div>
+</div></section>
+<section id="todo" style="border-bottom:0"><h2>Εκκρεμότητες</h2><ul class="todo-list">
+<li>Host: βαλίτσες πριν το check-in και μετά το check-out, φούρνος</li>
+<li>Ώρα κλεισίματος Fotografiska την Παραμονή (17:00 ή 20:00)</li>
+<li>Ώρες λειτουργιών Παραμονής στο Storkyrkan (17:00 / 23:00)</li>
+<li>Μουσείο Vasa ανοιχτό στις 26/12</li>
+<li>Ώρα Julotta (προαιρετικό)</li>
+<li>Checked βαλίτσα Ryanair για την επιστροφή</li>
+</ul><p class="note">Ωράρια και τιμές από επίσημες σελίδες και οδηγούς πόλης, Δεκέμβριος 2026. Ό,τι σημειώνεται «προς έλεγχο» δεν έχει επιβεβαιωθεί.</p></section></main>
+<footer>Stockholm · 23–26.12.2026 · God Jul ✨</footer></body></html>
